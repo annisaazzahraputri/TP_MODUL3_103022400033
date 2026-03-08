@@ -52,7 +52,7 @@
             labelOutput.Size = new Size(45, 54);
             labelOutput.TabIndex = 0;
             labelOutput.Text = "0";
-            labelOutput.Click += label1_Click;
+            //hapus baris ini
             // 
             // btn1
             // 
@@ -125,7 +125,7 @@
             btn0.TabIndex = 8;
             btn0.Text = "0";
             btn0.UseVisualStyleBackColor = true;
-            btn0.Click += button8_Click;
+            //hapus baris ini
             // 
             // btn3
             // 
@@ -153,7 +153,7 @@
             btn9.TabIndex = 11;
             btn9.Text = "9";
             btn9.UseVisualStyleBackColor = true;
-            btn9.Click += button11_Click;
+            //hapus baris ini
             // 
             // btnEqual
             // 
